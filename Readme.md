@@ -1,0 +1,1 @@
+Olá, nesse projeto tem meus primeiros passos com o Git.
